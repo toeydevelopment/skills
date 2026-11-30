@@ -45,7 +45,7 @@ Leave out:
 | Continue in a new session | `/arrow-mode` |
 | Hand Stage 2 to another model or session | `/arrow-mode core <contract-file>` |
 | Change an approved contract | "change the contract: <what and why>" |
-| Go faster on small work | "no gates" in the prompt |
+| Go faster on small work | "one gate" in the prompt: contract, core, and tests are reviewed together. "no gates" skips both. The default is always two. |
 | Stop Arrow from triggering | Delete the `arrow-mode` block from `AGENTS.md` or `CLAUDE.md`. |
 
 ## At a gate

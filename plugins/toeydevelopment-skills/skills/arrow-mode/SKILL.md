@@ -42,7 +42,10 @@ classification.
    the contract file and its doc-comments. Write no separate design document.
 2. **Two gates.** End your turn after Stage 1 and after Stage 2. Only the
    user's explicit approval opens a gate. Green tests, a subagent's report, or
-   your own confidence do not. Skip a gate only when the user says to.
+   your own confidence do not. Two gates is the default for every track. Only
+   when the user says "one gate" do you run Stages 1 and 2 together and stop
+   once, presenting both summaries. Only when the user says "no gates" do you
+   skip both. Never choose either yourself, however small the task.
 3. **Contract lock.** After Gate 1 the exported types and signatures are
    frozen. A gap found later (missing field, unhandled state, ambiguous rule)
    goes back to the user as a proposed contract change. Never edit a signature
