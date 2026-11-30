@@ -7,8 +7,10 @@ type, signature, example, and invariant. No business logic, no I/O.
 
 1. **Place the file.** Put it where the repo keeps domain code, named the way
    the repo names things (`contract.go`, `contract.ts`, `contract.rs`,
-   `contract.py` when there is no convention). Extending an existing Arrow
-   contract is an edit to that file, not a second file.
+   `contract.py` when there is no convention). One file per lifecycle or rule
+   set. A change to something an existing contract already models is an edit
+   to that file. An unrelated rule in the same package gets its own file
+   (`discount_contract.go`) and reuses the package's value types.
 
 2. **Write the types** (principle 1).
    - A value type and its parser signature for each constrained scalar.

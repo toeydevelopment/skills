@@ -119,6 +119,26 @@ investigation required, product decision required, or duplicate/superseded. It
 keeps observed facts, code-confirmed behavior, product decisions, hypotheses,
 and implementation proposals separate.
 
+### arrow-mode
+
+Run setup once per repository. It writes a short routing block and the
+repo's check commands into `AGENTS.md` or `CLAUDE.md`:
+
+```text
+/arrow-mode setup
+```
+
+After that, describe the change in plain words. Tasks that touch business
+rules route to Arrow without a command, and everything else is left alone:
+
+```text
+Orders over 10,000 baht paid by bank transfer get a 2% discount, capped at 500.
+```
+
+You approve twice: the compiling contract (types, examples, invariants), then
+the pure core and its tests. `/arrow-mode` with no argument resumes unfinished
+work in a new session, and `/arrow-mode help` suggests prompts.
+
 ## Repository layout
 
 ```text

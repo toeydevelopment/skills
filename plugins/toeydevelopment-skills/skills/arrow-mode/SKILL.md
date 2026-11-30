@@ -24,12 +24,17 @@ in a pure core behind them, then wires I/O around the core.
 | Form | Does |
 |---|---|
 | `/arrow-mode <goal>` | Classify, then run the pipeline from Stage 1. |
+| `/arrow-mode` | Find unfinished Arrow work in the repo and say what is next (see Resume). |
+| `/arrow-mode setup` | Make this repo route to Arrow by itself. Follow [references/setup.md](references/setup.md). |
+| `/arrow-mode help` | Answer from [references/help.md](references/help.md). Edit nothing, run nothing. |
 | `/arrow-mode contract <goal>` | Stage 1 only. |
 | `/arrow-mode core <contract-file>` | Stage 2 against an existing contract. |
 | `/arrow-mode shell <contract-file>` | Stage 3 around an existing core. |
-| `/arrow-mode help` | Explain this workflow from this file. Edit nothing, run nothing. |
 
-With a contract file and no stage word, pick the stage from disk (see Resume).
+The user never has to name a track or a stage. A goal in plain words is
+enough, and between stages "approve", "continue", or a requested change is a
+whole prompt. The stage words exist for fresh sessions and for overriding the
+classification.
 
 ## Invariants
 
@@ -48,13 +53,17 @@ With a contract file and no stage word, pick the stage from disk (see Resume).
 5. **The repo's conventions win.** Follow its layout, naming, error and Result
    types, and test runner over anything in the idiom sheets. Name every new
    dependency (a property-testing or Result library) in the Gate 1 summary.
-6. **Disk is the handoff.** Every stage leaves the work resumable by a fresh
+6. **The steps are the todo list.** Copy the numbered steps of the stage file
+   into your task list before starting it. A step you do not do stays in the
+   list as `skip: <reason>`.
+7. **Disk is the handoff.** Every stage leaves the work resumable by a fresh
    session with no chat history. Unimplemented bodies carry the literal marker
    `ARROW-STUB`.
 
 ## Step 1: classify
 
-Read the target code, find the language and the build and test commands, then
+Read the target code, find the language and the build and test commands (an
+`arrow-mode` block in `AGENTS.md` or `CLAUDE.md` already lists them), then
 pick one track. Open your reply with it in two lines (track, language, commands)
 before writing any file. Switch at once if the user disagrees.
 
@@ -100,6 +109,10 @@ command and its last lines into the gate summary. If a check cannot run, say
 so there instead of claiming it passed.
 
 ## Resume
+
+With no contract file named, run `grep -rl ARROW-STUB` over the source tree.
+Each hit is a contract waiting for Stage 2. Report what you found and what
+comes next, and start only when the user says to.
 
 Given a contract file in a fresh session, decide the stage from disk:
 
