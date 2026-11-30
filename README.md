@@ -21,6 +21,7 @@ workflows. The repository supports three standard distribution paths:
 | [flutter-ddd](plugins/toeydevelopment-skills/skills/flutter-ddd/) | Build Flutter features with DDD and Clean Architecture. |
 | [flutter-responsive-ui](plugins/toeydevelopment-skills/skills/flutter-responsive-ui/) | Build responsive Flutter interfaces without layout overflows. |
 | [line-dev-expert](plugins/toeydevelopment-skills/skills/line-dev-expert/) | Build LINE Messaging API, LIFF, Login, Pay, and Mini App integrations. |
+| [arrow-mode](plugins/toeydevelopment-skills/skills/arrow-mode/) | Design features and refactors contract-first: compiling types, a pure core with zero-mock and property tests, then the imperative shell, behind two review gates. |
 
 ## Install with skills.sh
 

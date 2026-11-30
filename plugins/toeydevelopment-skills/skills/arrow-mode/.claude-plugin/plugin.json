@@ -1,0 +1,11 @@
+{
+  "name": "arrow-mode",
+  "version": "0.1.0",
+  "description": "Contract-first, pure-core workflow: a compiling contract file, then a pure core with zero-mock and property tests, then the imperative shell, with two human review gates.",
+  "author": {
+    "name": "Toeydevelopment",
+    "url": "https://github.com/toeydevelopment"
+  },
+  "repository": "https://github.com/toeydevelopment/skills",
+  "license": "MIT"
+}

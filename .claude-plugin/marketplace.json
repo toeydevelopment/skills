@@ -86,6 +86,15 @@
         "repo": "toeydevelopment/skills",
         "path": "plugins/toeydevelopment-skills/skills/spec-first-delivery"
       }
+    },
+    {
+      "name": "arrow-mode",
+      "description": "Contract-first, pure-core workflow for features and refactors: a compiling contract file, then a pure core with zero-mock and property tests, then the imperative shell, with two human review gates. Idioms for Go, TypeScript, Rust, Dart, Java, and Python.",
+      "source": {
+        "source": "github",
+        "repo": "toeydevelopment/skills",
+        "path": "plugins/toeydevelopment-skills/skills/arrow-mode"
+      }
     }
   ]
 }
